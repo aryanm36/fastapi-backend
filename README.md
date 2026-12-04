@@ -31,3 +31,7 @@ git push origin main
 ```bash
 uvicorn main:app --reload
 ```
+```bash
+uv sync --frozen
+```
+
